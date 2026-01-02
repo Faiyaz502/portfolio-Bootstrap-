@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+     <meta name="description" content="personal portfolio">
+      <meta name="keyword" content="project ">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+        .active{
+            color: red !important;
+        }
+</style>
+</head>
+<body>
+
+    <!--Navbar-->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-lg">
+  <div class="container-fluid bg-dark ">
+    <a class="navbar-brand text-warning" href="#">Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse row" id="navbarNav">
+      <ul class="navbar-nav justify-content-center gap-5">
+        <li class="nav-item">
+          <a class="nav-link  text-light" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="service.html">Service</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="portfolio.html">Portfolio</a>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link text-light active" href="contact.html">Contact</a>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link text-light" href="about.html">About</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid">
+
+      <!-- Page Title -->
+    <header class="bg-primary text-white text-center py-4">
+        <h1>Contact With Me</h1>
+        <p class="lead">Get in touch.</p>
+    </header>
+
+    <div class="container my-5">
+
+        <!-- Contact Info Section -->
+        <div class="row mb-5 ">
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Address</h5>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Email</h5>
+                        <p>Akib@email.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Phone</h5>
+                        <p>684646845</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6">
+                    <div class="card shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title mb-4 text-center">Find Me Here</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7301.1239065901045!2d90.3687555389574!3d23.798608265918926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c1f3bba97017%3A0xc0a72d917e86f6ce!2z4KaV4Ka-4Kac4KeA4Kaq4Ka-4Kah4Ka84Ka-IOCmruCnh-Cmn-CnjeCmsOCniyDgprjgp43gpp_gp4fgprbgpqg!5e0!3m2!1sbn!2sbd!4v1767345954310!5m2!1sbn!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-100"></iframe>
+            </div>
+        </div>
+
+          </div>
+               <div class="col-md-6">
+                        <div class="card mb-5 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title mb-4 text-center">Send Me a Message</h3>
+
+                <form class="needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" required>
+                        <div class="invalid-feedback">
+                            Please enter your name.
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" required>
+                        <div class="invalid-feedback">
+                            Please enter a valid email.
+                        </div>
+                    </div>
+                                        <div class="mb-3">
+                        <label for="email" class="form-label">Contact Number</label>
+                        <input type="tel" class="form-control" id="tel" required>
+                        <div class="invalid-feedback">
+                            Enter Contact Number
+                        </div>
+                    </div>
+
+
+
+                                        <div class="mb-3">
+                        <label for="file" class="form-label">File Upload</label>
+                        <input type="file" class="form-control" id="file" >
+          
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="5" required></textarea>
+                        <div class="invalid-feedback">
+                            Please type your message.
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+            
+          </div>
+
+
+        </div>
+
+    
+
+    </div>
+</div>
+
+
+    
+
+
+<footer class="bg-dark text-white mt-auto py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p>&copy; 2025 Company, Inc. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <ul class="list-inline">
+                    <li class="list-inline-item"><a href="#" class="text-white">Privacy</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white">Terms</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+  (() => {
+  'use strict'
+
+  // Fetch all the forms we want to apply custom Bootstrap validation styles to
+  const forms = document.querySelectorAll('.needs-validation')
+
+  // Loop over them and prevent submission
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      }
+
+      form.classList.add('was-validated')
+      alert("Submitted Successfully!!")
+    }, false)
+  })
+})()
+</script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
